@@ -1,0 +1,6 @@
+"# Project 2025 Spring Semester" 
+"Проект для обработки строковых операций" 
+"## Файлы проекта:" 
+"- Str_App.cpp - основной файл приложения" 
+"- Str_Project.sln - решение Visual Studio" 
+"- TextOperations.h/.cpp - модуль текстовых операций" 
