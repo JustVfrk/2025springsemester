@@ -4,6 +4,7 @@
 #include <algorithm>
 #include <iostream>
 // Просто бестолковый коментарий
+//Бестолковый коментари для 3 лабы
 namespace TextLibrary
 {
     std::vector<std::string> ReadWordsFromFile(const std::string& filename)
