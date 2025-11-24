@@ -3,7 +3,7 @@
 #include <sstream>
 #include <algorithm>
 #include <iostream>
-
+// Просто бестолковый коментарий
 namespace TextLibrary
 {
     std::vector<std::string> ReadWordsFromFile(const std::string& filename)

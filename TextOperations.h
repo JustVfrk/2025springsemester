@@ -1,4 +1,4 @@
-
+// просто бестолковый коментарий
 
 #ifdef _WIN64
     #ifdef TEXT_OPERATIONS_EXPORTS
