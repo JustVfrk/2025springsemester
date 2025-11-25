@@ -1,5 +1,5 @@
 // просто бестолковый коментарий
-
+//Бестолковый коментари для 3 лабы
 #ifdef _WIN64
     #ifdef TEXT_OPERATIONS_EXPORTS
         #define DLL_EXPORT __declspec(dllexport)

@@ -4,6 +4,7 @@
 #include <algorithm>
 #include <iostream>
 // Просто бестолковый коментарий
+//Бестолковый коментари для 3 лабы
 namespace TextLibrary
 {
     std::vector<std::string> ReadWordsFromFile(const std::string& filename)
@@ -40,14 +41,14 @@ namespace TextLibrary
         return result;
     }
 
-    std::vector<std::string> CutWords(const std::vector<std::string>& words, size_t length)
+    std::vector<std::string> CutWords(const std::vector<std::string>& words, size_t limit)
     {
         std::vector<std::string> result;
         for (auto word : words)
         {
-            if (word.length() > length)
+            if (word.length() > limit)
             {
-                word = word.substr(0, length);
+                word = word.substr(0, limit);
             }
             result.push_back(word);
         }
